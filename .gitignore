@@ -1,0 +1,12 @@
+﻿.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+config.toml
+__pycache__/
+.venv/
+venv/
+models/
+*.gguf
